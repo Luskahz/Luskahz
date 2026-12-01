@@ -107,39 +107,39 @@
     <clipPath id="languageBarClip">
       <rect x="48" y="448" width="1104" height="13" rx="6.5" />
     </clipPath>
-    <g clip-path="url(#languageBarClip)"><rect x="48.00" y="448" width="293.68" height="13" fill="#38BDF8" /><rect x="341.68" y="448" width="280.03" height="13" fill="#F89820" /><rect x="621.71" y="448" width="279.78" height="13" fill="#F7DF1E" /><rect x="901.49" y="448" width="94.22" height="13" fill="#3178C6" /><rect x="995.71" y="448" width="59.60" height="13" fill="#F97316" /><rect x="1055.32" y="448" width="96.68" height="13" fill="#64748B" /></g>
+    <g clip-path="url(#languageBarClip)"><rect x="48.00" y="448" width="288.33" height="13" fill="#38BDF8" /><rect x="336.33" y="448" width="274.92" height="13" fill="#F89820" /><rect x="611.25" y="448" width="274.68" height="13" fill="#F7DF1E" /><rect x="885.93" y="448" width="92.50" height="13" fill="#3178C6" /><rect x="978.44" y="448" width="58.52" height="13" fill="#F97316" /><rect x="1036.95" y="448" width="115.05" height="13" fill="#64748B" /></g>
     
         <g transform="translate(48 492)">
           <circle cx="6" cy="-4" r="5" fill="#38BDF8" />
           <text x="19" class="language">Jupyter Notebook</text>
-          <text x="172" class="percentage">26,6%</text>
+          <text x="172" class="percentage">26,1%</text>
         </g>
         <g transform="translate(416 492)">
           <circle cx="6" cy="-4" r="5" fill="#F89820" />
           <text x="19" class="language">Java</text>
-          <text x="172" class="percentage">25,4%</text>
+          <text x="172" class="percentage">24,9%</text>
         </g>
         <g transform="translate(784 492)">
           <circle cx="6" cy="-4" r="5" fill="#F7DF1E" />
           <text x="19" class="language">JavaScript</text>
-          <text x="172" class="percentage">25,3%</text>
+          <text x="172" class="percentage">24,9%</text>
         </g>
         <g transform="translate(48 520)">
           <circle cx="6" cy="-4" r="5" fill="#3178C6" />
           <text x="19" class="language">TypeScript</text>
-          <text x="172" class="percentage">8,5%</text>
+          <text x="172" class="percentage">8,4%</text>
         </g>
         <g transform="translate(416 520)">
           <circle cx="6" cy="-4" r="5" fill="#F97316" />
           <text x="19" class="language">HTML</text>
-          <text x="172" class="percentage">5,4%</text>
+          <text x="172" class="percentage">5,3%</text>
         </g>
         <g transform="translate(784 520)">
           <circle cx="6" cy="-4" r="5" fill="#64748B" />
           <text x="19" class="language">Outras</text>
-          <text x="172" class="percentage">8,8%</text>
+          <text x="172" class="percentage">10,4%</text>
         </g>
 
   <text x="48" y="536" class="footer">GitHub Search + REST API · forks e repositórios arquivados não entram no volume de código</text>
-  <text x="1152" y="536" text-anchor="end" class="footer">Atualizado em 28 de nov. de 2026</text>
+  <text x="1152" y="536" text-anchor="end" class="footer">Atualizado em 1 de dez. de 2026</text>
 </svg>
